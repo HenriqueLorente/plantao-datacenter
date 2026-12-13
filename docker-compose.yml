@@ -1,0 +1,8 @@
+# Plantão Datacenter: docker compose up -d  (ou podman compose up -d)  →  http://localhost:8080
+services:
+  plantao:
+    image: ghcr.io/henriquelorente/plantao-datacenter:latest
+    container_name: plantao
+    ports:
+      - "8080:80"
+    restart: unless-stopped
