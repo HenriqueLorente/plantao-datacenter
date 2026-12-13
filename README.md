@@ -8,7 +8,11 @@ Roda no navegador do PC · 100% offline · em português</p>
 <img src="img/01-datacenter-3d.jpg" width="49%"> <img src="img/02-terminal.jpg" width="49%">
 </p>
 
-> 🎥 **Vídeo mostrando o jogo:** _em breve no canal [@litux_henrique](https://www.youtube.com/@litux_henrique)_
+> 
+
+https://github.com/user-attachments/assets/e32bcc18-bb9f-4fba-b65f-3654df077023
+
+
 
 ## O que tem no jogo
 
